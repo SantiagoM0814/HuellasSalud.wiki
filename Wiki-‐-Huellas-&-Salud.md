@@ -93,7 +93,7 @@ Desarrollar el software con todas las funcionalidades definidas y realizar su im
 [Documento técnico Web](https://docs.google.com/document/d/1Tef04WC0dGnhmQN-UkVFiRuFSGUhkGtCaHgEcSeq8eE/edit?usp=drive_link)
 [Requerimientos](https://docs.google.com/spreadsheets/d/1QfIsi85s5_7__jFKureUyJBhdWYhsbge/edit?usp=drive_link&ouid=102882396956295577982&rtpof=true&sd=true)
 [Lista de chequeo ISO-25010](https://docs.google.com/spreadsheets/d/15q_aGw0D0ErXyCRv790L7KoKhtKHmOVL/edit?usp=drive_link&ouid=102882396956295577982&rtpof=true&sd=true)
-[Modelo de calidad](https://docs.google.com/document/d/1FndBZkfHdRkEEy17QHHmUZqScZc_yo3f/edit?usp=drive_link&ouid=102882396956295577982&rtpof=true&sd=true)
+[Modelo de calidad](https://docs.google.com/document/d/1JFdVfVpufze61XGFKeXbcdJJF1xf7W3JtoD-lPVDY4M/edit?usp=drive_link)
 [Manual de usuario Web - Administrador](https://docs.google.com/document/d/1ssKk7grRcF_5jdIjX1h0E8nasEjvbwb1J8uKqdgrIKc/edit?usp=drive_link)
 [Manual de usuario Web - Veterinario](https://docs.google.com/document/d/1Aq4gkrzXm3iy6zUdlnM847EMxQULNkGuoktYjO4N8Ys/edit?usp=drive_link)
 [Manual de usuario Web - Cliente](https://docs.google.com/document/d/156mEVa3BRYiV2-WM23OHmv6ZkmMfb30rj6UhQPmncsE/edit?usp=drive_link)

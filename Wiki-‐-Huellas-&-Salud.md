@@ -70,16 +70,16 @@ Verificar el correcto funcionamiento en un entorno real.
 
 Implementar un plan de pruebas integral para validar:
 
-✔ Rendimiento
+* Rendimiento
 Comprobar que el sistema opera de manera estable bajo diferentes cargas.
 
-✔ Corrección de errores
+* Corrección de errores
 Detectar y corregir fallos en:
 Lógica de negocio
 Interfaz
 Integración entre módulos
 
-✔ Experiencia del usuario
+* Experiencia del usuario
 Garantizar que cada funcionalidad cumple correctamente con los requisitos del usuario final antes de su despliegue.
 
 7. Documentación y Capacitaciones

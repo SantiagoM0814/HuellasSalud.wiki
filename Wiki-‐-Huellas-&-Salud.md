@@ -24,8 +24,6 @@ Desarrollar e implementar un sistema de información integral para la gestión a
 
 ### Fase 1: Análisis (Trimestre I)
 
-
-
 #### 1.1 Planteamiento del Problema
 La Veterinaria Animal Planet enfrenta una serie de problemas operativos que impactan directamente en la eficiencia, precisión y calidad de sus servicios. La ausencia de un sistema de gestión integrado ha derivado en pérdidas significativas de tiempo, errores frecuentes y una experiencia insatisfactoria para los clientes. Estos obstáculos no solo limitan la capacidad de ofrecer un servicio de alta calidad, sino que también frenan el crecimiento y la competitividad del negocio en el mercado veterinario.
 
@@ -61,10 +59,25 @@ Los requerimientos del sistema se estructuran en dos categorías principales, lo
 
 [Documento: Requerimientos funcionales y no funcionales](https://docs.google.com/spreadsheets/d/1QfIsi85s5_7__jFKureUyJBhdWYhsbge/edit?usp=sharing&ouid=104434373282235252393&rtpof=true&sd=true)
 
+
+#### 1.8 Casos de Uso
+
+Los casos de uso describen las interacciones principales entre los usuarios y el sistema. Su objetivo es definir qué funcionalidades debe ofrecer la aplicación desde la perspectiva del usuario final.
+Este apartado permite entender el comportamiento esperado del sistema ante diferentes escenarios y asegura que las necesidades del usuario están correctamente representadas.
+
+[Carpeta con los casos de uso](https://drive.google.com/drive/folders/1w_1-KANBAYGKX0y1WqZLUtTQVu4fllLg?usp=sharing)
+
+#### 1.9 Validación de Requerimientos
+
+* [Mockup de la aplicación Web](https://drive.google.com/drive/folders/15BEsbfHmNjxSPt8Cb3XOXUNKRQpyFvgb?usp=sharing)
+* [Mockup de la aplicación Movil](https://www.figma.com/design/vxukzkJwsK45Vcdl0rPCN6/Huellas---Salud?node-id=0-1&t=ldAOjWutIaRWRZay-1)
+
 #### Documentos de apoyo:
 
 * [Documentación del proyecto](https://docs.google.com/document/d/19zdvmtFB5rAyxHIWzhdfrjsXB2sOyKBo/edit?usp=sharing&ouid=104434373282235252393&rtpof=true&sd=true)
 * [Recolección de Datos](https://docs.google.com/document/d/1vtAHC-1q29xIrO_1llDAO6ppvKZc2xFY5tWxnQFdJCE/edit?tab=t.0)
+
+### Fase 2: Diseño (Trimestre 2)
 
 ## Documentación Web
 [Formato del proyecto](https://docs.google.com/document/d/19zdvmtFB5rAyxHIWzhdfrjsXB2sOyKBo/edit?usp=drive_link&ouid=102882396956295577982&rtpof=true&sd=true)

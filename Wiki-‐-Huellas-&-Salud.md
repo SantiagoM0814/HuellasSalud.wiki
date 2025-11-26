@@ -1,92 +1,58 @@
 # Huellas & Salud – Wiki del Proyecto
+
+## Descripción General del Proyecto
+
+Huellas y Salud es una solución integral diseñada para optimizar la gestión y atención al cliente en clínicas veterinarias. Este sistema responde a las necesidades de organización, eficiencia y calidad del servicio mediante funciones esenciales, como la programación, modificación y cancelación de citas. Además, permite registrar y actualizar historiales médicos de las mascotas, incluyendo detalles sobre vacunaciones, tratamientos y alergias, e incorpora un módulo para la administración de inventarios, servicios y facturación, ofreciendo una gestión más efectiva y centralizada.
+
 ## Objetivo General
 
-Desarrollar un sistema de información de gestión veterinaria mediante una plataforma web integral que optimice los procesos administrativos y clínicos de las clínicas veterinarias.
-El proyecto contempla:
-### Desarrollo del software
-Incluye funcionalidades para:
-* Programación y gestión de citas.
-* Seguimiento y control de historias clínicas.
-* Gestión de inventario de productos y servicios.
-* Mejora en la atención al cliente mediante procesos digitalizados.
-
-### Implementación del sistema
-
-Con los objetivos de:
-* Incrementar la eficiencia operativa de la veterinaria.
-* Reducir errores manuales en registros e información sensible.
-* Mejorar la experiencia del cliente.
-* Centralizar, asegurar y organizar la información.
-La plataforma busca modernizar los procesos veterinarios, garantizando una transición fluida desde la etapa de desarrollo hasta su puesta en marcha en el entorno real.
+Desarrollar e implementar un sistema de información integral para la gestión administrativa, clínica y operativa de clínicas veterinarias, optimizando procesos y digitalizando la atención al cliente.
 
 ## Objetivos Específicos
-1. Levantamiento y análisis de requerimientos
-Realizar el procedimiento de licitación para recopilar, analizar y documentar detalladamente los requerimientos operativos y técnicos de la clínica veterinaria.
+* Se realizará el procedimiento de licitación para el levantamiento y análisis de requerimientos del sistema, garantizando una comprensión detallada de las necesidades operativas y técnicas de la clínica veterinaria.
 
-2. Diseño de la arquitectura del sistema
-Elaborar artefactos mediante UML que representen:
-* Casos de uso
-* Diagramas de clases
+* Diseñar la arquitectura del sistema mediante la elaboración de artefactos por medio de UML.
 
-3. Desarrollo de la interfaz del sistema
-Diseñar una interfaz intuitiva que permita a los usuarios:
-* Programar, modificar y cancelar citas.
-* Gestionar procesos clínicos y administrativos de forma eficiente.
+* Desarrollar una interfaz intuitiva que permita a los usuarios programar, modificar y cancelar citas de manera sencilla, con recordatorios sistematizados para los propietarios.
 
-4. Desarrollo de módulos especializados
+* Elaborar manuales de usuario y capacitaciones para garantizar que los empleados de la veterinaria puedan utilizar el sistema de manera eficiente.
 
-Implementar soluciones mediante los siguientes módulos funcionales:
-* Módulo de Historia Clínica
-* Registro y actualización de:
-Vacunas
-Tratamientos
-Cirugías
-Diagnotico
+* Desarrollar e implementar el software con todas las funcionalidades definidas para mejorar la administración y gestión veterinaria.
 
-Sistema de Gestión de Inventario
-Control de stock de medicamentos, insumos y productos veterinarios.
-Actualización de existencias.
 
-Sistema de Verificación de Correo
-Validación de cuentas de usuario.
+## Ciclo de Vida del Software (SDLC)
 
-Módulo de Citas
-Programación, reprogramacióny cancelación.
+### Fase 1: Análisis (Trimestre I)
 
-Gestión de agendas por profesional.
 
-Módulo de Usuarios
-Administración de roles.
-Control de acceso seguro.
 
-5. Despliegue e Implementación
+#### 1.1 Planteamiento del Problema
+La Veterinaria Animal Planet enfrenta una serie de problemas operativos que impactan directamente en la eficiencia, precisión y calidad de sus servicios. La ausencia de un sistema de gestión integrado ha derivado en pérdidas significativas de tiempo, errores frecuentes y una experiencia insatisfactoria para los clientes. Estos obstáculos no solo limitan la capacidad de ofrecer un servicio de alta calidad, sino que también frenan el crecimiento y la competitividad del negocio en el mercado veterinario.
 
-Objetivos:
-Integrar los módulos al flujo operativo real de la clínica.
-Garantizar la adopción del sistema mediante capacitación.
-Verificar el correcto funcionamiento en un entorno real.
+En la situación actual, la clínica depende de métodos manuales o herramientas básicas, como hojas de Excel y registros en papel, para la gestión de citas, inventarios, historiales médicos y procesos financieros. Esta dependencia genera una serie de ineficiencias, incluyendo errores humanos y pérdida de datos, lo que dificulta enormemente la toma de decisiones rápidas y precisas.
 
-6. Objetivo de Pruebas del Sistema
+#### 1.2 Pregunta Problema
+¿Cómo la Veterinaria Animal Planet puede gestionar la información de manera sistematizada, centralizada y segura para la mejora de sus servicios internos y la gestión de sus usuarios?
 
-Implementar un plan de pruebas integral para validar:
+#### 1.3 Alcance
+El presente documento define el alcance del proyecto de desarrollo e implementación de un sistema de información para gestión veterinaria, el cual contempla el diseño, construcción y despliegue de una plataforma integral que optimice los procesos administrativos, clínicos y de atención al cliente.
+El sistema estará compuesto por módulos especializados. Cada módulo se desarrollará bajo estándares de calidad, garantizando usabilidad, seguridad e integración fluida con las operaciones diarias de la clínica.
+Este alcance cubre desde el levantamiento de requerimientos hasta la puesta en marcha del software, incluyendo pruebas, capacitación y documentación, con el objetivo final de modernizar y eficientizar la gestión veterinaria.
 
-* Rendimiento
-Comprobar que el sistema opera de manera estable bajo diferentes cargas.
+#### 1.4 Justificación
+El proyecto Huellas y Salud nace como una solución a las diversas necesidades operativas de las veterinarias y centros de salud para mascotas, con un enfoque particular en Veterinaria Animal Planet. Actualmente, la gestión manual de citas, historiales clínicos y la comunicación con los clientes genera ineficiencias, pérdida de información y dificultades en la administración, afectando tanto al personal como a los propietarios de mascotas.
+El diseño y desarrollo de un software de gestión veterinaria permitirá optimizar estos procesos mediante la centralización de la información en un sistema accesible, la sistematización de tareas repetitivas y la mejora en la administración de citas, recordatorios y documentación clínica. A través de una interfaz intuitiva y un diseño estructurado con tecnologías web, el sistema facilitará la programación, modificación y cancelación de citas, el seguimiento de historiales médicos y la gestión de inventarios de productos y servicios, mejorando así la eficiencia operativa.
+La implementación de este software no solo reducirá los errores humanos y el tiempo destinado a tareas administrativas, así mismo potenciará la experiencia del cliente, brindándole acceso rápido y preciso a la información de sus mascotas. 
 
-* Corrección de errores
-Detectar y corregir fallos en:
-Lógica de negocio
-Interfaz
-Integración entre módulos
+#### 1.5 Mapa de Procesos (BPMN)
 
-* Experiencia del usuario
-Garantizar que cada funcionalidad cumple correctamente con los requisitos del usuario final antes de su despliegue.
+[BPMN de los procesos de Huellas y Salud.](https://drive.google.com/drive/folders/15FUBya12O4ZTiE-26Y3SMBFr3xzA1b5c?usp=sharing)
 
-7. Documentación y Capacitaciones
-Elaborar manuales de usuario y guías de capacitación para asegurar que el personal de la veterinaria pueda utilizar el sistema de forma eficiente y correcta.
 
-8. Desarrollo e Implementación Final
-Desarrollar el software con todas las funcionalidades definidas y realizar su implementación final, optimizando así la administración y gestión veterinaria.
+#### 1.6 Recolección de Información
+
+
+#### Documentos de apoyo: [[Documentación del proyecto](https://docs.google.com/document/d/19zdvmtFB5rAyxHIWzhdfrjsXB2sOyKBo/edit?usp=sharing&ouid=104434373282235252393&rtpof=true&sd=true)]
 
 ## Documentación Web
 [Formato del proyecto](https://docs.google.com/document/d/19zdvmtFB5rAyxHIWzhdfrjsXB2sOyKBo/edit?usp=drive_link&ouid=102882396956295577982&rtpof=true&sd=true)

@@ -53,6 +53,14 @@ La implementación de este software no solo reducirá los errores humanos y el t
 
 La técnica utilizada para la recolección de datos consistió en la realización de una encuesta, la cual incluía 14 preguntas y fue respondida por 32 personas. Esta encuesta sirvió como herramienta para evaluar la viabilidad de un aplicativo web para la gestión veterinaria, brindando mayor confianza en el proceso de creación del software "Huellas y Salud".      
 
+
+#### 1.7 Requerimientos del Sistema
+
+Para garantizar que el sistema cumpla con los objetivos de negocio y la experiencia del usuario, se ha optado por el enfoque de Historias de Usuario.
+Los requerimientos del sistema se estructuran en dos categorías principales, los requerimientos Funcionales y los no Funcionales:
+
+[Documento: Requerimientos funcionales y no funcionales](https://docs.google.com/spreadsheets/d/1QfIsi85s5_7__jFKureUyJBhdWYhsbge/edit?usp=sharing&ouid=104434373282235252393&rtpof=true&sd=true)
+
 #### Documentos de apoyo:
 
 * [Documentación del proyecto](https://docs.google.com/document/d/19zdvmtFB5rAyxHIWzhdfrjsXB2sOyKBo/edit?usp=sharing&ouid=104434373282235252393&rtpof=true&sd=true)

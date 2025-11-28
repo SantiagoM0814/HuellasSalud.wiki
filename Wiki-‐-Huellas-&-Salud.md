@@ -97,6 +97,13 @@ Para tener buenas practicas, se crean dos maquetados, una para móvil y otra par
 #### 2.3 Diagrama de Despliegue
 
 * [Diagrama de Despliegue](https://drive.google.com/file/d/1baPbtiplNL_DtbikRI8rB3vEK_kkDXXs/view?usp=sharing)
+
+
+#### 2.4 Prototipo Navegable
+
+* [Repositorio Web](https://github.com/SantiagoM0814/HuellasSalud)
+
+
 ## Documentación Web
 [Formato del proyecto](https://docs.google.com/document/d/19zdvmtFB5rAyxHIWzhdfrjsXB2sOyKBo/edit?usp=drive_link&ouid=102882396956295577982&rtpof=true&sd=true)
 [Documento técnico Web](https://docs.google.com/document/d/1Tef04WC0dGnhmQN-UkVFiRuFSGUhkGtCaHgEcSeq8eE/edit?usp=drive_link)

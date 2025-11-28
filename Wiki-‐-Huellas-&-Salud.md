@@ -100,7 +100,19 @@ Para tener buenas practicas, se crean dos maquetados, una para móvil y otra par
 * [Repositorio Web](https://github.com/SantiagoM0814/HuellasSalud)
 
 
+### Fase 3: Desarrollo (Trimestre III)
 
+#### 3.1 Base de datos
+
+*Se deja el espació para el word donde se ve operaciones en CRUD de la base de datos*
+
+#### 3.2 Seguridad de datos
+
+*Se deja el espació para el word donde se ve la encriptación de la base de datos*
+
+#### 3.4 API REST (v1) con seguridad
+
+*Se deja el espació para el word donde se ve la Validación de datos y Tokens*
 
 
 

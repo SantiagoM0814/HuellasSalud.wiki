@@ -145,6 +145,53 @@ Para la metodolía agil se utilizó el aplicativo de Trello, en donde contamos c
 * [Reporte de Trello](https://drive.google.com/drive/folders/1GefONyOQAy7TnclJ8VauoNKDWRp4jL3a?usp=sharing)
 
 
+### ✔️ FASE 5: DESPLIEGUE Y CIERRE (TRIMESTRE V)
+
+#### 5.1 FrontEnd Web – 80%
+
+* [Repositorio Web](https://github.com/SantiagoM0814/HuellasSalud)
+
+
+#### 5.2 Pruebas de software
+
+*Para las pruebas unitarias se dividieron en 3 partes (Web, Movil y API)*
+
+* [Pruebas unitarias API](https://drive.google.com/drive/folders/1tS3kZONP01dE9ZBZ5f5WyKHvDMy6vb9C?usp=sharing)
+* [Pruebas unitarias WEB](https://drive.google.com/drive/folders/1UiCldHRVSmbcRsYQn15wdUidVMH3NpHy?usp=sharing)
+* [Pruebas unitarias MOVIL](https://drive.google.com/drive/folders/1edxx5_erjsDMMIk39pmaRrKnrATrWQv8?usp=sharing)
+
+#### 5.3 Planes operativos
+
+* [Plan de instalación](https://docs.google.com/document/d/1r1tf9lg9pV58N7TzZ2LeDpv5NE0dlrpgaCGyL66j2zI/edit?usp=sharing)
+* [Plan de migración](https://docs.google.com/document/d/1H2GulHIoGmPjPKyRpdfWlWjbEqtRsOxHScVF-MzPyuw/edit?usp=sharing)
+* [Plan de Respaldo y Recuperación](https://docs.google.com/document/d/11pp7G0SQfMxZg0k1iFN2rLXhDQbB0j_TRLXYyFII7hE/edit?usp=sharing)
+* [Plan de Capacitación y Formación](https://docs.google.com/document/d/1R20yO3AFOWJco1DlItRAnKvj5tZjKYtJg_XC0IdIRZg/edit?usp=sharing)
+
+
+#### 5.4 Manuales
+
+Para los manuales usuario Web se dividieron en 3 usuarios (Admin, Veterinario y Clientes)
+
+* [Administrador](https://docs.google.com/document/d/1ssKk7grRcF_5jdIjX1h0E8nasEjvbwb1J8uKqdgrIKc/edit?usp=sharing)
+* [Cliente](https://docs.google.com/document/d/156mEVa3BRYiV2-WM23OHmv6ZkmMfb30rj6UhQPmncsE/edit?usp=sharing)
+* [Veterinario](https://docs.google.com/document/d/1Aq4gkrzXm3iy6zUdlnM847EMxQULNkGuoktYjO4N8Ys/edit?usp=sharing)
+
+Para el manual de usuario unicamente se tuvo en cuenta el usuario Admin
+* [Adminitrador](https://docs.google.com/document/d/1fbGvRb4sHQkEju-OfEa8kjud2uOt5gbtq8JwSa80X1Q/edit?usp=sharing)
+
+Para el manual de instalación se tiene la Apk y su correspondiente manual
+
+* [Huellas&Salud.apk](https://drive.google.com/file/d/10Rs8lAfr3oJO4tBhkMM4NWcL8gZdWc_z/view?usp=sharing) 
+* [Manual de Instalación Móvil](https://docs.google.com/document/d/1yUexbpnFCDk0exlpcebP7Cl4EFPgzdOZauCqgqVBwVo/edit?usp=sharing)
+
+Manual de Documento tecnico
+* [Manual Tecnico](https://docs.google.com/document/d/1Tef04WC0dGnhmQN-UkVFiRuFSGUhkGtCaHgEcSeq8eE/edit?usp=sharing)
+
+#### 5.5 Despliegue final del sistema
+
+[Diagrama de despliegue](https://drive.google.com/file/d/1D_eQX6og-bRF4a2hWYKavEuvNZd8vM7f/view?usp=sharing)
+
+
 ## Documentos de apoyo:
 
 * [Documentación del proyecto](https://docs.google.com/document/d/19zdvmtFB5rAyxHIWzhdfrjsXB2sOyKBo/edit?usp=sharing&ouid=104434373282235252393&rtpof=true&sd=true)

@@ -76,10 +76,6 @@ Para tener buenas practicas, se crean dos maquetados, una para móvil y otra par
 
 
 
-#### Documentos de apoyo:
-
-* [Documentación del proyecto](https://docs.google.com/document/d/19zdvmtFB5rAyxHIWzhdfrjsXB2sOyKBo/edit?usp=sharing&ouid=104434373282235252393&rtpof=true&sd=true)
-* [Recolección de Datos](https://docs.google.com/document/d/1vtAHC-1q29xIrO_1llDAO6ppvKZc2xFY5tWxnQFdJCE/edit?tab=t.0)
 
 ### FASE 2: DISEÑO (TRIMESTRE 2)
 
@@ -102,6 +98,17 @@ Para tener buenas practicas, se crean dos maquetados, una para móvil y otra par
 #### 2.4 Prototipo Navegable
 
 * [Repositorio Web](https://github.com/SantiagoM0814/HuellasSalud)
+
+
+
+
+
+
+
+#### Documentos de apoyo:
+
+* [Documentación del proyecto](https://docs.google.com/document/d/19zdvmtFB5rAyxHIWzhdfrjsXB2sOyKBo/edit?usp=sharing&ouid=104434373282235252393&rtpof=true&sd=true)
+* [Recolección de Datos](https://docs.google.com/document/d/1vtAHC-1q29xIrO_1llDAO6ppvKZc2xFY5tWxnQFdJCE/edit?tab=t.0)
 
 
 ## Documentación Web

@@ -22,7 +22,7 @@ Desarrollar e implementar un sistema de información integral para la gestión a
 
 ## Ciclo de Vida aplicado en el Software Huellas y Salud (SDLC)
 
-### Fase 1: Análisis (Trimestre I)
+### FASE 1: ANALISIS (TRIMESTRE 1)
 
 #### 1.1 Planteamiento del Problema
 La Veterinaria Animal Planet enfrenta una serie de problemas operativos que impactan directamente en la eficiencia, precisión y calidad de sus servicios. La ausencia de un sistema de gestión integrado ha derivado en pérdidas significativas de tiempo, errores frecuentes y una experiencia insatisfactoria para los clientes. Estos obstáculos no solo limitan la capacidad de ofrecer un servicio de alta calidad, sino que también frenan el crecimiento y la competitividad del negocio en el mercado veterinario.
@@ -69,16 +69,34 @@ Este apartado permite entender el comportamiento esperado del sistema ante difer
 
 #### 1.9 Validación de Requerimientos
 
+Para tener buenas practicas, se crean dos maquetados, una para móvil y otra para web.
+
 * [Mockup de la aplicación Web](https://drive.google.com/drive/folders/15BEsbfHmNjxSPt8Cb3XOXUNKRQpyFvgb?usp=sharing)
 * [Mockup de la aplicación Movil](https://www.figma.com/design/vxukzkJwsK45Vcdl0rPCN6/Huellas---Salud?node-id=0-1&t=ldAOjWutIaRWRZay-1)
+
+
 
 #### Documentos de apoyo:
 
 * [Documentación del proyecto](https://docs.google.com/document/d/19zdvmtFB5rAyxHIWzhdfrjsXB2sOyKBo/edit?usp=sharing&ouid=104434373282235252393&rtpof=true&sd=true)
 * [Recolección de Datos](https://docs.google.com/document/d/1vtAHC-1q29xIrO_1llDAO6ppvKZc2xFY5tWxnQFdJCE/edit?tab=t.0)
 
-### Fase 2: Diseño (Trimestre 2)
+### FASE 2: DISEÑO (TRIMESTRE 2)
 
+#### 2.1 Fichas Técnicas y Costos
+
+* [Fichas técnicas de hardware/software](https://docs.google.com/document/d/10N2r5QrV3MdN0LRlCDJvBencru6dB7hM/edit?usp=sharing&ouid=104434373282235252393&rtpof=true&sd=true)
+* [Comparativo de proveedores y Estimación de costos](https://docs.google.com/document/d/1B8Uy6LbihsO0P4Zn4a4dcl1B1UQ6X3Gs/edit?usp=sharing&ouid=104434373282235252393&rtpof=true&sd=true)
+
+
+#### 2.2 Diseño Arquitectónico
+
+* [Diagrama de Clases](https://drive.google.com/file/d/1ionrj3LSR6KaGUEkIMLRsEfHXlaWQeqZ/view?usp=sharing)
+
+
+#### 2.3 Diagrama de Despliegue
+
+* [Diagrama de Despliegue](https://drive.google.com/file/d/1baPbtiplNL_DtbikRI8rB3vEK_kkDXXs/view?usp=sharing)
 ## Documentación Web
 [Formato del proyecto](https://docs.google.com/document/d/19zdvmtFB5rAyxHIWzhdfrjsXB2sOyKBo/edit?usp=drive_link&ouid=102882396956295577982&rtpof=true&sd=true)
 [Documento técnico Web](https://docs.google.com/document/d/1Tef04WC0dGnhmQN-UkVFiRuFSGUhkGtCaHgEcSeq8eE/edit?usp=drive_link)

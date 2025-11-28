@@ -22,7 +22,7 @@ Desarrollar e implementar un sistema de información integral para la gestión a
 
 ## Ciclo de Vida aplicado en el Software Huellas y Salud (SDLC)
 
-### FASE 1: ANALISIS (TRIMESTRE 1)
+### ✔️ FASE 1: ANALISIS (TRIMESTRE 1)
 
 #### 1.1 Planteamiento del Problema
 La Veterinaria Animal Planet enfrenta una serie de problemas operativos que impactan directamente en la eficiencia, precisión y calidad de sus servicios. La ausencia de un sistema de gestión integrado ha derivado en pérdidas significativas de tiempo, errores frecuentes y una experiencia insatisfactoria para los clientes. Estos obstáculos no solo limitan la capacidad de ofrecer un servicio de alta calidad, sino que también frenan el crecimiento y la competitividad del negocio en el mercado veterinario.
@@ -77,7 +77,7 @@ Para tener buenas practicas, se crean dos maquetados, una para móvil y otra par
 
 
 
-### FASE 2: DISEÑO (TRIMESTRE 2)
+### ✔️ FASE 2: DISEÑO (TRIMESTRE 2)
 
 #### 2.1 Fichas Técnicas y Costos
 
@@ -100,7 +100,7 @@ Para tener buenas practicas, se crean dos maquetados, una para móvil y otra par
 * [Repositorio Web](https://github.com/SantiagoM0814/HuellasSalud)
 
 
-### Fase 3: Desarrollo (Trimestre III)
+### ✔️ FASE 3: DESARROLLO (TRIMESTRE III)
 
 #### 3.1 Base de datos
 
@@ -115,37 +115,37 @@ Para tener buenas practicas, se crean dos maquetados, una para móvil y otra par
 *Se deja el espació para el word donde se ve la Validación de datos y Tokens*
 
 
+### ✔️ FASE 4: INTEGRACIÓN Y CONSUMO (TRIMESTRE IV)
+
+#### 4.1 FrontEnd Web – 80%
+
+* [Repositorio Web](https://github.com/SantiagoM0814/HuellasSalud)
+
+#### 4.2 App móvil
+
+* [Repositorio Movil](https://github.com/SantiagoM0814/huellas_salud_movil)
+
+#### 4.3 Documentación API
+
+* [API](https://huellassalud.onrender.com/swagger/#/)
 
 
-#### Documentos de apoyo:
+#### 4.4 Modelo de calidad
+
+Como modelo de calidad se utilizo la lista de Chequeo ISO 25010, en donde se encuentran 122 items, en donde cumplen 64 items de Verificación
+
+* [Lista de Chequeo ISO 25010](https://docs.google.com/spreadsheets/d/15q_aGw0D0ErXyCRv790L7KoKhtKHmOVL/edit?usp=sharing&ouid=104434373282235252393&rtpof=true&sd=true)
+
+
+#### 4.5 Metodología ágil aplicada
+
+Para la metodolía agil se utilizó el aplicativo de Trello, en donde contamos con un tablero y un reporte con todas las actividades realizadas.
+
+* [Tablero de Trello](https://trello.com/invite/b/688d69c92ed14b11a2ce3889/ATTI8248249076eb0ce20c223327a7facd01AD69935D/huellas-salud)
+* [Reporte de Trello](https://drive.google.com/drive/folders/1GefONyOQAy7TnclJ8VauoNKDWRp4jL3a?usp=sharing)
+
+
+## Documentos de apoyo:
 
 * [Documentación del proyecto](https://docs.google.com/document/d/19zdvmtFB5rAyxHIWzhdfrjsXB2sOyKBo/edit?usp=sharing&ouid=104434373282235252393&rtpof=true&sd=true)
 * [Recolección de Datos](https://docs.google.com/document/d/1vtAHC-1q29xIrO_1llDAO6ppvKZc2xFY5tWxnQFdJCE/edit?tab=t.0)
-
-
-## Documentación Web
-[Formato del proyecto](https://docs.google.com/document/d/19zdvmtFB5rAyxHIWzhdfrjsXB2sOyKBo/edit?usp=drive_link&ouid=102882396956295577982&rtpof=true&sd=true)
-[Documento técnico Web](https://docs.google.com/document/d/1Tef04WC0dGnhmQN-UkVFiRuFSGUhkGtCaHgEcSeq8eE/edit?usp=drive_link)
-[Requerimientos](https://docs.google.com/spreadsheets/d/1QfIsi85s5_7__jFKureUyJBhdWYhsbge/edit?usp=drive_link&ouid=102882396956295577982&rtpof=true&sd=true)
-[Lista de chequeo ISO-25010](https://docs.google.com/spreadsheets/d/15q_aGw0D0ErXyCRv790L7KoKhtKHmOVL/edit?usp=drive_link&ouid=102882396956295577982&rtpof=true&sd=true)
-[Modelo de calidad](https://docs.google.com/document/d/1JFdVfVpufze61XGFKeXbcdJJF1xf7W3JtoD-lPVDY4M/edit?usp=drive_link)
-[Manual de usuario Web - Administrador](https://docs.google.com/document/d/1ssKk7grRcF_5jdIjX1h0E8nasEjvbwb1J8uKqdgrIKc/edit?usp=drive_link)
-[Manual de usuario Web - Veterinario](https://docs.google.com/document/d/1Aq4gkrzXm3iy6zUdlnM847EMxQULNkGuoktYjO4N8Ys/edit?usp=drive_link)
-[Manual de usuario Web - Cliente](https://docs.google.com/document/d/156mEVa3BRYiV2-WM23OHmv6ZkmMfb30rj6UhQPmncsE/edit?usp=drive_link)
-[Plan de capacitación y formación](https://docs.google.com/document/d/1R20yO3AFOWJco1DlItRAnKvj5tZjKYtJg_XC0IdIRZg/edit?usp=drive_link)
-[Plan de Implantación](https://docs.google.com/document/d/1r1tf9lg9pV58N7TzZ2LeDpv5NE0dlrpgaCGyL66j2zI/edit?usp=drive_link)
-[Plan de migración](https://docs.google.com/document/d/1H2GulHIoGmPjPKyRpdfWlWjbEqtRsOxHScVF-MzPyuw/edit?usp=drive_link)
-[Plan de respaldo y recuperación](https://docs.google.com/document/d/11pp7G0SQfMxZg0k1iFN2rLXhDQbB0j_TRLXYyFII7hE/edit?usp=drive_link)
-[Plan de pruebas general](https://docs.google.com/document/d/1_FTNJ7RsjgGXzAsMRVlVPZTDQiMzb7xxAiRWevPIjWE/edit?usp=sharing)
-[Pruebas Unitarias Web](https://drive.google.com/drive/folders/1UiCldHRVSmbcRsYQn15wdUidVMH3NpHy?usp=drive_link)
-[Pruebas Unitarias API](https://drive.google.com/drive/folders/1tS3kZONP01dE9ZBZ5f5WyKHvDMy6vb9C?usp=drive_link)
-[Arquitectura del sistema](https://docs.google.com/document/d/1KzeHO3qqBy2ScF6q-fAo1dHzsZxlz9VU/edit?usp=sharing&ouid=102882396956295577982&rtpof=true&sd=true)
-
-## Documentación Móvil
-[Formato del proyecto](https://docs.google.com/document/d/1GaW-Dd8a2Js66jIEGJmJ6Cz6_QjOtF_c/edit?usp=drive_link&ouid=102882396956295577982&rtpof=true&sd=true)
-[Documento Técnico](https://docs.google.com/document/d/1Cc0MAOWHn3RtI98YeQPoTtMYsGxFlv3WhBaxcXZbqWA/edit?usp=drive_link)
-[Requerimientos](https://docs.google.com/spreadsheets/d/1QfIsi85s5_7__jFKureUyJBhdWYhsbge/edit?usp=drive_link&ouid=102882396956295577982&rtpof=true&sd=true)
-[Manual de instalación y APK](https://drive.google.com/drive/folders/1WWYAltuD5Hiedk_3CaszyOZIoqcEc2ie?usp=drive_link)
-[Manual de usuario Móvil](https://docs.google.com/document/d/1fbGvRb4sHQkEju-OfEa8kjud2uOt5gbtq8JwSa80X1Q/edit?usp=sharing)
-[Pruebas unitarias Móvil](https://drive.google.com/drive/folders/1edxx5_erjsDMMIk39pmaRrKnrATrWQv8?usp=drive_link)
-

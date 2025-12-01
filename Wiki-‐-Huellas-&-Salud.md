@@ -163,7 +163,7 @@ Para la metodolía agil se utilizó el aplicativo de Trello, en donde contamos c
 
 #### 5.3 Planes operativos
 
-* [Plan de instalación](https://docs.google.com/document/d/1r1tf9lg9pV58N7TzZ2LeDpv5NE0dlrpgaCGyL66j2zI/edit?usp=sharing)
+* [Plan de implantación](https://docs.google.com/document/d/1r1tf9lg9pV58N7TzZ2LeDpv5NE0dlrpgaCGyL66j2zI/edit?usp=sharing)
 * [Plan de migración](https://docs.google.com/document/d/1H2GulHIoGmPjPKyRpdfWlWjbEqtRsOxHScVF-MzPyuw/edit?usp=sharing)
 * [Plan de Respaldo y Recuperación](https://docs.google.com/document/d/11pp7G0SQfMxZg0k1iFN2rLXhDQbB0j_TRLXYyFII7hE/edit?usp=sharing)
 * [Plan de Capacitación y Formación](https://docs.google.com/document/d/1R20yO3AFOWJco1DlItRAnKvj5tZjKYtJg_XC0IdIRZg/edit?usp=sharing)

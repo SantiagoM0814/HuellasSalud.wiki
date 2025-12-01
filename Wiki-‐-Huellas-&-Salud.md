@@ -93,7 +93,7 @@ Para tener buenas practicas, se crean dos maquetados, una para móvil y otra par
 #### 2.3 Diagrama de Despliegue
 
 * [Diagrama de Despliegue web](https://drive.google.com/file/d/1baPbtiplNL_DtbikRI8rB3vEK_kkDXXs/view?usp=sharing)
-* [Diagrama de Despliegue movil](https://drive.google.com/file/d/1baPbtiplNL_DtbikRI8rB3vEK_kkDXXs/view?usp=sharing)
+* [Diagrama de Despliegue movil](https://drive.google.com/file/d/1D_eQX6og-bRF4a2hWYKavEuvNZd8vM7f/view?usp=sharing)
 
 
 #### 2.4 Prototipo Navegable
@@ -191,7 +191,7 @@ Manual de Documento tecnico
 #### 5.5 Despliegue final del sistema
 
 * [Diagrama de Despliegue web](https://drive.google.com/file/d/1baPbtiplNL_DtbikRI8rB3vEK_kkDXXs/view?usp=sharing)
-* [Diagrama de Despliegue movil](https://drive.google.com/file/d/1baPbtiplNL_DtbikRI8rB3vEK_kkDXXs/view?usp=sharing)
+* [Diagrama de Despliegue movil](https://drive.google.com/file/d/1D_eQX6og-bRF4a2hWYKavEuvNZd8vM7f/view?usp=sharing)
 
 
 ## Documentos de apoyo:

@@ -155,11 +155,16 @@ Para la metodolía agil se utilizó el aplicativo de Trello, en donde contamos c
 
 #### 5.2 Pruebas de software
 
-*Para las pruebas unitarias se dividieron en 3 partes (Web, Movil y API)*
+Para las pruebas unitarias se dividieron en 3 partes (Web, Movil y API)
 
 * [Pruebas unitarias API](https://drive.google.com/drive/folders/1tS3kZONP01dE9ZBZ5f5WyKHvDMy6vb9C?usp=sharing)
 * [Pruebas unitarias WEB](https://drive.google.com/drive/folders/1UiCldHRVSmbcRsYQn15wdUidVMH3NpHy?usp=sharing)
 * [Pruebas unitarias MOVIL](https://drive.google.com/drive/folders/1edxx5_erjsDMMIk39pmaRrKnrATrWQv8?usp=sharing)
+
+Plan de pruebas general y Plan de pruebas automatizadas:
+
+* [Plan de pruebas general](https://docs.google.com/document/d/1_FTNJ7RsjgGXzAsMRVlVPZTDQiMzb7xxAiRWevPIjWE/edit?usp=sharing)
+* [Plan de pruebas automatizadas](https://docs.google.com/document/d/1NceXfJEhxJWqGA00feCH4JiGGSoF0jRkRqeQp1dJdzY/edit?usp=sharing)
 
 #### 5.3 Planes operativos
 

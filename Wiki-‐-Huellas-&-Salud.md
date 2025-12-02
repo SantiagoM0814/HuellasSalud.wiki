@@ -198,6 +198,9 @@ Manual de Documento tecnico
 * [Diagrama de Despliegue web](https://drive.google.com/file/d/1baPbtiplNL_DtbikRI8rB3vEK_kkDXXs/view?usp=sharing)
 * [Diagrama de Despliegue movil](https://drive.google.com/file/d/1D_eQX6og-bRF4a2hWYKavEuvNZd8vM7f/view?usp=sharing)
 
+#### 5.6 Arquitectura del sistema
+
+* [Arquitectura del Sistema Huellas & Salud](https://docs.google.com/document/d/1KzeHO3qqBy2ScF6q-fAo1dHzsZxlz9VU/edit?usp=sharing&ouid=102882396956295577982&rtpof=true&sd=true)
 
 ## Documentos de apoyo:
 

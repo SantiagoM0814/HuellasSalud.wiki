@@ -105,15 +105,15 @@ Para tener buenas practicas, se crean dos maquetados, una para móvil y otra par
 
 #### 3.1 Base de datos
 
-*Se deja el espació para el word donde se ve operaciones en CRUD de la base de datos*
+* [CRUD base de datos](https://docs.google.com/document/d/1DQfd4uL4AZQ7ruTTXPVlsoXicVH5hTvD/edit?usp=sharing&ouid=102882396956295577982&rtpof=true&sd=true)
 
 #### 3.2 Seguridad de datos
 
-*Se deja el espació para el word donde se ve la encriptación de la base de datos*
+* [Encriptación base de datos](https://docs.google.com/document/d/11zbdmYY-gpeLG-VLynb-rjOTswH7tI-W/edit?usp=sharing&ouid=102882396956295577982&rtpof=true&sd=true)
 
 #### 3.4 API REST (v1) con seguridad
 
-*Se deja el espació para el word donde se ve la Validación de datos y Tokens*
+* [Validación de datos](https://docs.google.com/document/d/1J8Ny-TnYNCWxo3l0urtQ4Ay6GEpQ10YZ/edit?usp=sharing&ouid=102882396956295577982&rtpof=true&sd=true)
 
 
 ### ✔️ FASE 4: INTEGRACIÓN Y CONSUMO (TRIMESTRE IV)
